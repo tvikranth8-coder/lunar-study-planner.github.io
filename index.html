@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lunar AI</title>
+</head>
+
+<body style="font-family: Arial; text-align: center; background-color: #0b0c2a; color: white;">
+
+  <h1>🌙 Lunar AI Study Planner</h1>
+
+  <p>Hello, I am Vikranth, an aspiring AI developer.</p>
+
+  <h2>About My Project</h2>
+  <p>Lunar AI is a study planner that helps students manage their time using smart suggestions.</p>
+
+  <h2>Try Demo</h2>
+
+  <input id="goal" placeholder="Enter your goal" style="padding:10px; width:250px;">
+  <br><br>
+
+  <button onclick="plan()" style="padding:10px;">Generate Plan</button>
+
+  <h3 id="output"></h3>
+
+  <script>
+    function plan() {
+      var g = document.getElementById("goal").value;
+      if(g === "") {
+        document.getElementById("output").innerText = "Please enter a goal.";
+      } else {
+        document.getElementById("output").innerText =
+        "Study 2 hours daily for " + g + " and revise weekly.";
+      }
+    }
+  </script>
+
+</body>
+</html>
